@@ -1,4 +1,4 @@
-## 📋 Project Overview
+##  Project Overview
 
 This project implements an **unsupervised learning pipeline** using **Variational Autoencoders (VAEs)** for clustering hybrid language music tracks. The system extracts latent representations from audio and/or lyrics data and performs clustering analysis. Three difficulty levels are implemented, comparing VAE-based approaches with baseline methods (K-Means, DBSCAN).
 
@@ -10,7 +10,7 @@ This project implements an **unsupervised learning pipeline** using **Variationa
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 project/
@@ -45,7 +45,7 @@ project/
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### 1. Installation
 
@@ -79,7 +79,7 @@ The notebook is pre-configured to work with **real data** from the `data/` folde
 
 ---
 
-## 🧠 Models
+##  Models
 
 ### LinearVAE (Easy Task)
 - **Input**: Text embeddings (384-dim BERT)
@@ -105,7 +105,7 @@ The notebook is pre-configured to work with **real data** from the `data/` folde
 
 ---
 
-## 📊 Evaluation Metrics
+##  Evaluation Metrics
 
 ### Internal Metrics (No Ground Truth Required)
 
@@ -125,7 +125,7 @@ The notebook is pre-configured to work with **real data** from the `data/` folde
 
 ---
 
-## 📈 Results Summary
+##  Results Summary
 
 ### Final Metrics Comparison (K-Means Clustering)
 
@@ -156,7 +156,7 @@ The notebook is pre-configured to work with **real data** from the `data/` folde
 
 ---
 
-## 📸 Generated Visualizations
+##  Generated Visualizations
 
 The pipeline generates the following visualizations in `results/latent_visualization/`:
 
@@ -171,7 +171,7 @@ The pipeline generates the following visualizations in `results/latent_visualiza
 
 ---
 
-## 🔧 Code Usage Examples
+##  Code Usage Examples
 
 ### Loading Datasets
 
@@ -248,7 +248,7 @@ plot_clusters(latent_vectors, kmeans_labels, true_labels=true_labels,
 
 ---
 
-## 📦 Dependencies
+##  Dependencies
 
 ```
 torch>=1.10.0
@@ -271,7 +271,7 @@ pip install -r requirements.txt
 
 ---
 
-## 📚 References
+##  References
 
 - **VAE**: Kingma & Welling, "Auto-Encoding Variational Bayes" (2013)
 - **Beta-VAE**: Higgins et al., "beta-VAE: Learning Basic Visual Concepts with a Constrained Variational Framework" (2017)
@@ -280,7 +280,7 @@ pip install -r requirements.txt
 
 ---
 
-## 🐛 Troubleshooting
+##  Troubleshooting
 
 | Issue | Solution |
 |-------|----------|
@@ -293,7 +293,7 @@ pip install -r requirements.txt
 
 ---
 
-## ✅ Deliverables Checklist
+##  Deliverables Checklist
 
 ### Implementation
 - [x] **Easy Task**: LinearVAE for hybrid language text clustering
@@ -330,6 +330,6 @@ pip install -r requirements.txt
 
 ---
 
-## 📝 License
+## License
 
 This project is for educational purposes (CSE 425 - Neural Networks Course Project).
