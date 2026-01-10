@@ -1,4 +1,4 @@
-## 📋 Project Overview
+## Project Overview
 
 This project implements an **unsupervised learning pipeline** using **Variational Autoencoders (VAEs)** for clustering hybrid language music tracks. The system extracts latent representations from audio and/or lyrics data and performs clustering analysis. Three difficulty levels are implemented, comparing VAE-based approaches with baseline methods (K-Means, DBSCAN).
 
@@ -8,11 +8,11 @@ This project implements an **unsupervised learning pipeline** using **Variationa
 | **Task 2** | Medium | Audio (.wav files) | ConvVAE | Spectrogram-based clustering of guitar notes |
 | **Task 3** | Hard | Multi-modal (Audio features + Lyrics) | Beta-VAE | Disentangled multi-modal fusion clustering |
 
----
 
-## 📁 Project Structure
 
-```
+ Project Structure
+
+
 project/
 ├── data/
 │   ├── spotify/                  # Spotify songs CSV (English lyrics + audio features)
@@ -45,9 +45,9 @@ project/
 
 ---
 
-## 🚀 Quick Start
+Quick Start
 
-### 1. Installation
+1. Installation
 
 ```bash
 # Clone or download the project
